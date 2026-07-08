@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/PromptVault.Api/PromptVault.Api.csproj" />
+    <Project Path="backend/PromptVault.Application/PromptVault.Application.csproj" />
+    <Project Path="backend/PromptVault.Domain/PromptVault.Domain.csproj" />
+    <Project Path="backend/PromptVault.Infrastructure/PromptVault.Infrastructure.csproj" />
+  </Folder>
+</Solution>

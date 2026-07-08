@@ -1,0 +1,11 @@
+bin/
+obj/
+node_modules/
+dist/
+.env
+.DS_Store
+*.user
+*.suo
+.vs/
+.vscode/*
+!.vscode/extensions.json
